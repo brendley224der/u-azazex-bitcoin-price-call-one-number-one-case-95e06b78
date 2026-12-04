@@ -34,3 +34,7 @@ python3 main.py   # writes /output/entry.txt (264 characters)
 ```
 
 Pure Python standard library, deterministic: identical output on every run.
+The program derives the call from named market levels (flush low $50,855,
+bounce high $54,574) — midpoint rounded half-up to $52,715, asserted in code —
+rather than hard-coding the number, and self-checks that the written text
+carries the derived call and the midpoint expression.
